@@ -1,0 +1,10 @@
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],P=Object.fromEntries(PRODUCTS.map(p=>[p.id,p]));
+const calm=matchMedia("(prefers-reduced-motion:reduce)"),phone=matchMedia("(max-width:760px)"),clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),ease=t=>1-(1-t)**3;
+const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
+/* ---------- language */
+const FONT={en:["Eczar",800,"Anek Latin"],hi:["Yatra One",400,"Anek Devanagari"],mr:["Yatra One",400,"Anek Devanagari"],gu:["Anek Gujarati",800,"Anek Gujarati"],pa:["Anek Gurmukhi",800,"Anek Gurmukhi"],bn:["Galada",400,"Anek Bangla"],ta:["Arima",700,"Anek Tamil"],te:["Anek Telugu",800,"Anek Telugu"],kn:["Anek Kannada",800,"Anek Kannada"],ml:["Arima",700,"Anek Malayalam"],or:["Anek Odia",800,"Anek Odia"],ur:["Noto Nastaliq Urdu",700,"Noto Naskh Arabic"]};
+// four heading styles for English; 4 hangs the letters from a line, the way Hindi is written
+const STYLE=[["Eczar",800],["Rakkas",400],["Yatra One",400],["Yatra One",400]];let look=+(store.get("look")||1);if(!STYLE[look-1])look=1;
+let L=store.get("lang")||(navigator.languages||[]).map(x=>x.slice(0,2)).find(x=>DICT[x])||"en";if(!DICT[L])L="en";
+const t=(k,v)=>DICT[L][k].replace("{}",v),nm=p=>DICT[L].n[p.id],rs=n=>"₹"+n.toLocaleString("en-IN");
+function setLang(l){L=l;store.set("lang",l);const h=document.documentElement;h.lang=l;h.dir=l=="ur"?"rtl":"ltr";const b=FONT[l][2],[a,w]=l=="en"?STYLE[look-1]:FONT[l],q=n=>"family="+n.replace(/ /g,"+");$("#font").href=`https://fonts.googleapis.com/css2?${a==b?"":q(a)+(w>400?":wght@"+w:"")+"&"}${q(b)}:wght@${l=="ur"?"500;700":"500;700;800"}&family=Kalam:wght@400&display=swap`;h.style.setProperty("--disp",`"${a}"`);h.style.setProperty("--dw",w);h.style.setProperty("--body",`"${b}"`);foot();$$("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));$("#lang").textContent=LANGS[l];$("#lang").setAttribute("aria-label",t("lang")+": "+LANGS[l]);badge()}
