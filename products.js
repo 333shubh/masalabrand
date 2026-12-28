@@ -1,0 +1,5 @@
+// MOCK DATA: prices, sizes and ingredients are samples until you set the real ones. Names and sentences are in lang.js.
+// sky = colour behind the pack, pow = its powder, ink = text colour on that powder, inside = ingredient codes from lang.js
+const SIZES={masala:[["100 g",1],["250 g",2.2]],achar:[["500 g",1],["1 kg",1.85]]};
+const PRODUCTS=[
+{id:"mirch",type:"masala",price:99,sky:"#f0c469",sun:"#f8e2ae",pow:"#8e2413",ink:"#fff1d6",inside:"chilli"}];
