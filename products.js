@@ -3,4 +3,5 @@
 const SIZES={masala:[["100 g",1],["250 g",2.2]],achar:[["500 g",1],["1 kg",1.85]]};
 const PRODUCTS=[
 {id:"mirch",type:"masala",price:99,sky:"#f0c469",sun:"#f8e2ae",pow:"#8e2413",ink:"#fff1d6",inside:"chilli"},
-{id:"haldi",type:"masala",price:89,sky:"#b9bd86",sun:"#f3e3b0",pow:"#d29a35",ink:"#2a1613",inside:"haldi"}];
+{id:"haldi",type:"masala",price:89,sky:"#b9bd86",sun:"#f3e3b0",pow:"#d29a35",ink:"#2a1613",inside:"haldi"},
+{id:"dhaniya",type:"masala",price:89,sky:"#ee9f86",sun:"#f8dda6",pow:"#a9995d",ink:"#2a1613",inside:"dhaniya"}];
