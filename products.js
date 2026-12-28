@@ -10,4 +10,5 @@ const PRODUCTS=[
 {id:"chai",type:"masala",price:149,sky:"#93b3ab",sun:"#f5d9a6",pow:"#7a5230",ink:"#fff1d6",inside:"sonth elaichi dalchini laung kali"},
 {id:"chaat",type:"masala",price:99,sky:"#e2a196",sun:"#f8dfb0",pow:"#6b4230",ink:"#fff1d6",inside:"amchur kala jeera kali pudina hing"},
 {id:"jeera",type:"masala",price:119,sky:"#ecc27c",sun:"#f9e6b8",pow:"#75522f",ink:"#fff1d6",inside:"jeera"},
-{id:"chole",type:"masala",price:119,sky:"#efb084",sun:"#f9deac",pow:"#83401f",ink:"#fff1d6",inside:"dhaniya anar jeera badi chilli tej"}];
+{id:"chole",type:"masala",price:119,sky:"#efb084",sun:"#f9deac",pow:"#83401f",ink:"#fff1d6",inside:"dhaniya anar jeera badi chilli tej"},
+{id:"sabji",type:"masala",price:109,sky:"#b9c08c",sun:"#f3e0a8",pow:"#a5692b",ink:"#2a1613",inside:"dhaniya jeera haldi chilli saunf amchur hing"}];
